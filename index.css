@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    margin: 0;
+    padding: 0;
+  }
+  
+  header {
+    background-color: #007bfc;
+    padding: 10px 0;
+    text-align: center;
+  }
+  
+  nav .tab {
+    background: white;
+    color: #007bfc;
+    border: none;
+    padding: 10px 20px;
+    margin: 0 5px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  nav .tab:hover {
+    background-color: #e6e6e6;
+  }
+  
+  .container {
+    max-width: 600px;
+    margin: 40px auto 100px;
+    background: white;
+    padding: 30px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border-radius: 10px;
+  }
+  
+  h1 {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  label {
+    margin-top: 10px;
+    display: block;
+    font-weight: bold;
+  }
+  
+  input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .input-section {
+    display: block;
+  }
+  
+  .hidden {
+    display: none;
+  }
+  
+  footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #007bfc;
+    text-align: center;
+    padding: 15px 0;
+  }
+  
+  .compress-btn {
+    padding: 12px 25px;
+    font-size: 16px;
+    background-color: white;
+    color: #007bfc;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 0 10px;
+  }
+  
+  .compress-btn:hover {
+    background-color: #e6e6e6;
+  }
+  

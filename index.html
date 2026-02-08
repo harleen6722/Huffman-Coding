@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Huffman Compressor</title>
+  <link rel="stylesheet" href="./style/style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <button class="tab" onclick="showInput('link')">Link</button>
+      <button class="tab" onclick="showInput('text')">Text</button>
+      <button class="tab" onclick="showInput('password')">Password</button>
+      <button class="tab" onclick="showInput('decode')">Decode</button>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h1>Huffman Compressor & Decompressor</h1>
+
+    <div id="linkInput" class="input-section">
+      <label for="link">Enter Link:</label>
+      <input type="text" id="link" placeholder="https://example.com" />
+    </div>
+
+    <div id="textInput" class="input-section hidden">
+      <label for="text">Enter Text:</label>
+      <textarea id="text" rows="4" placeholder="Type your text here..."></textarea>
+    </div>
+
+    <div id="passwordInput" class="input-section hidden">
+      <label for="password">Enter Password:</label>
+      <input type="password" id="password" />
+    </div>
+
+    <div id="decodeInput" class="input-section hidden">
+      <label for="encoded">Paste Compressed Code:</label>
+      <textarea id="encoded" rows="4" placeholder="Paste compressed code here..."></textarea>
+    </div>
+  </div>
+
+  <footer>
+    <button class="compress-btn" onclick="compressSelected()">Compress</button>
+    <button class="compress-btn" onclick="decodeInput()">Decode</button>
+  </footer>
+
+  <script src="./script/index.js"></script>
+</body>
+</html>
